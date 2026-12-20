@@ -1,0 +1,40 @@
+{
+  "template": {
+    "repo": "dnagpt/OmniGene-4-SFT-v5-merged",
+    "revision": "6cae274079dd715be35d40e9b0da1328bc4c5d27",
+    "sha256": {
+      "bio_sft_v5_meta.json": "eb373ee596bbd792b1b0b5d657b09f8b47f6b973f629a08b6e3e359a78520836",
+      "chat_template.jinja": "85a08664d16d8f3be4416c92427b3ac10df1024ac566cc0b4bc3bab409393f98",
+      "config.json": "d4935ae922a1592e4535d7bed1a35e119a14d4f7bdbbff2fb8d326e53509e681",
+      "generation_config.json": "bcf7482afbc0b679b6f6345a13b60260ca43c6e949297b16fb21aa80b56f73e3",
+      "model-00001-of-00011.safetensors": "b507e9ff2e8a3eac7c3abcb03d9d36cdd7e3923293c18b21b39e4f40312fc872",
+      "model-00002-of-00011.safetensors": "a3de0db5c643901359f34e370d6dbaac67aa8579b94222ef31c9ed0b87c3b7c2",
+      "model-00003-of-00011.safetensors": "3e1e2ec1733ed44dcd006f3b1ef86bb0e227e60c5598b1084514b99115ae0ac2",
+      "model-00004-of-00011.safetensors": "3e82183ebddb4a089e06adf263f117846ddb56c86326a1f1c3fb4c75000e3606",
+      "model-00005-of-00011.safetensors": "ca31edefa91a729479dd309e596a748c796726863207dc2c2d78627f0184fc2f",
+      "model-00006-of-00011.safetensors": "9d19d4ac0730df16340d7249637ccf4762692b292e113fa33130969ac312c644",
+      "model-00007-of-00011.safetensors": "09c478a686e9d04bf404b265a45db5b2dd53cc767b0b675743d2ae91f9c7dec6",
+      "model-00008-of-00011.safetensors": "478a1a904f405f790d8bbae897bb640ec385bf019bdbe7e3c863b0f603712f06",
+      "model-00009-of-00011.safetensors": "4efe932ccd45b6d54ab7e4802d12bb8847de75134f020fb1d1b5559325ae3ff4",
+      "model-00010-of-00011.safetensors": "66eec551d30538fe5650e71427d5c63b47edcbe6ce0b7117bca169716e205f83",
+      "model-00011-of-00011.safetensors": "d147eecdaa2c03e46c451f1f24732a2c5c5f4ec993b92ce7aba3923316bdbadd",
+      "model.safetensors.index.json": "6a0357e26b5226a5a75678f200b8d30f8645b580f301cffe592e3d6fa7ccb89f",
+      "struct_heads.pt": "ccd3e10492bc4a66a7a96ec16b1c2e63f29ea205cd1f5566fa8bc7b22323fab1",
+      "tokenizer.json": "7a1150e789379996f41858aed1ff5e72a2d34d8e50f16dce504c0859a007d144",
+      "tokenizer_config.json": "a649af5e5f6c0b830dd2d65b25ef41e670ecb0431c711b0ab7bffa29756001b0"
+    }
+  },
+  "adapter": {
+    "repo": "dnagpt/OmniGene-4-SFT-v5",
+    "revision": "899fb5db753ded0d465b46f30494dd661bec112b",
+    "sha256": {
+      "bio_sft_v5_meta.json": "eb373ee596bbd792b1b0b5d657b09f8b47f6b973f629a08b6e3e359a78520836",
+      "chat_template.jinja": "85a08664d16d8f3be4416c92427b3ac10df1024ac566cc0b4bc3bab409393f98",
+      "embedding_weights.pt": "968693c70aea84968b79cfdec4bcc28da57286a4e04ea6a920651e0ef820b688",
+      "lora_weights.pt": "c7a3f2b9df658332dc3bd020ba30a7a93f47d53eccf65cc1ca0b0803b5e8aaa1",
+      "struct_heads.pt": "ccd3e10492bc4a66a7a96ec16b1c2e63f29ea205cd1f5566fa8bc7b22323fab1",
+      "tokenizer.json": "7a1150e789379996f41858aed1ff5e72a2d34d8e50f16dce504c0859a007d144",
+      "tokenizer_config.json": "a649af5e5f6c0b830dd2d65b25ef41e670ecb0431c711b0ab7bffa29756001b0"
+    }
+  }
+}
